@@ -1,0 +1,838 @@
+video,track_id,clase,n_frames_roi,trayectoria,n_eventos
+seg_000.mp4,3,motorcycle,64,sale_derecho,1
+seg_000.mp4,11,car,63,sale_derecho,1
+seg_000.mp4,16,car,61,entra_superior -> sale_superior,2
+seg_000.mp4,37,car,94,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,43,bicycle,4,sin_cruce_detectado,0
+seg_000.mp4,65,car,172,entra_superior,1
+seg_000.mp4,66,car,150,sale_derecho -> sale_superior,2
+seg_000.mp4,90,car,91,entra_superior -> sale_izquierdo,2
+seg_000.mp4,94,car,102,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,114,car,74,sale_derecho,1
+seg_000.mp4,129,car,71,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,134,car,97,entra_superior -> sale_superior,2
+seg_000.mp4,151,car,185,sale_derecho -> sale_superior,2
+seg_000.mp4,174,motorcycle,20,sin_cruce_detectado,0
+seg_000.mp4,179,motorcycle,74,sin_cruce_detectado,0
+seg_000.mp4,198,car,69,sale_derecho,1
+seg_000.mp4,202,car,1,sin_cruce_detectado,0
+seg_000.mp4,215,car,674,entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_izquierdo,6
+seg_000.mp4,218,car,118,sale_derecho -> sale_superior,2
+seg_000.mp4,219,car,70,sale_derecho,1
+seg_000.mp4,220,car,143,entra_superior -> sale_superior -> entra_superior -> sale_superior,4
+seg_000.mp4,224,car,67,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,235,car,61,sale_derecho,1
+seg_000.mp4,247,motorcycle,35,sin_cruce_detectado,0
+seg_000.mp4,254,motorcycle,1,sin_cruce_detectado,0
+seg_000.mp4,278,car,89,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,279,car,88,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,282,car,92,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,284,car,105,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,286,car,121,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,303,truck,109,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,308,car,93,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,314,car,86,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,323,bicycle,276,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,338,car,74,sale_derecho,1
+seg_000.mp4,358,car,191,entra_izquierdo -> sale_izquierdo,2
+seg_000.mp4,360,car,184,sale_derecho -> sale_superior,2
+seg_000.mp4,368,bicycle,9,sin_cruce_detectado,0
+seg_000.mp4,376,car,55,sale_derecho,1
+seg_000.mp4,390,car,78,sale_derecho,1
+seg_000.mp4,399,car,89,sale_derecho,1
+seg_000.mp4,422,car,88,sale_derecho,1
+seg_000.mp4,432,car,94,sale_derecho,1
+seg_000.mp4,444,car,77,sale_derecho,1
+seg_000.mp4,451,motorcycle,24,sin_cruce_detectado,0
+seg_000.mp4,456,car,71,sale_derecho,1
+seg_000.mp4,458,motorcycle,53,entra_izquierdo -> entra_derecho,2
+seg_000.mp4,455,car,136,entra_superior -> sale_izquierdo,2
+seg_000.mp4,484,truck,11,sale_derecho,1
+seg_000.mp4,491,car,66,sin_cruce_detectado,0
+seg_000.mp4,493,bicycle,54,sin_cruce_detectado,0
+seg_000.mp4,496,bicycle,40,sin_cruce_detectado,0
+seg_000.mp4,514,truck,93,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,521,car,3,sin_cruce_detectado,0
+seg_000.mp4,531,car,80,entra_superior -> sale_izquierdo,2
+seg_000.mp4,535,car,66,sale_derecho,1
+seg_000.mp4,540,car,67,sale_derecho,1
+seg_000.mp4,567,truck,60,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,573,motorcycle,62,sale_derecho,1
+seg_000.mp4,584,car,133,entra_superior -> sale_izquierdo,2
+seg_000.mp4,587,car,50,sale_derecho,1
+seg_000.mp4,643,car,57,sale_derecho -> sale_izquierdo,2
+seg_000.mp4,668,car,63,sale_derecho,1
+seg_000.mp4,700,car,48,sale_derecho,1
+seg_001.mp4,735,car,64,sale_derecho,1
+seg_001.mp4,773,car,75,sale_derecho -> sale_izquierdo -> entra_izquierdo -> sale_izquierdo,4
+seg_001.mp4,775,truck,6,sin_cruce_detectado,0
+seg_001.mp4,780,truck,1,sin_cruce_detectado,0
+seg_001.mp4,782,car,84,sale_derecho -> sale_izquierdo,2
+seg_001.mp4,786,truck,8,sin_cruce_detectado,0
+seg_001.mp4,806,car,72,sale_derecho,1
+seg_001.mp4,823,car,70,sale_derecho,1
+seg_001.mp4,828,motorcycle,32,sin_cruce_detectado,0
+seg_001.mp4,874,car,44,sale_derecho,1
+seg_001.mp4,938,car,66,sale_derecho,1
+seg_001.mp4,942,car,63,sale_derecho,1
+seg_001.mp4,952,truck,13,sin_cruce_detectado,0
+seg_001.mp4,945,car,292,entra_superior -> sale_superior -> entra_superior,3
+seg_001.mp4,982,car,89,sale_derecho,1
+seg_001.mp4,1077,car,62,sale_derecho,1
+seg_001.mp4,1136,car,43,sale_derecho,1
+seg_001.mp4,1144,car,3,sin_cruce_detectado,0
+seg_001.mp4,1145,car,1,sin_cruce_detectado,0
+seg_001.mp4,1148,truck,16,sale_izquierdo,1
+seg_001.mp4,1142,car,166,entra_superior -> sale_izquierdo,2
+seg_001.mp4,1155,car,62,sale_derecho,1
+seg_001.mp4,1209,car,288,entra_superior -> sale_izquierdo,2
+seg_001.mp4,1212,car,55,sale_derecho,1
+seg_001.mp4,1231,car,56,sale_derecho,1
+seg_001.mp4,1245,car,47,sale_derecho,1
+seg_001.mp4,1269,motorcycle,1,sin_cruce_detectado,0
+seg_001.mp4,1271,motorcycle,2,sin_cruce_detectado,0
+seg_001.mp4,1279,car,76,sale_derecho,1
+seg_001.mp4,1292,car,12,sin_cruce_detectado,0
+seg_001.mp4,1307,car,124,sale_derecho,1
+seg_001.mp4,1347,car,58,sale_derecho,1
+seg_001.mp4,1388,motorcycle,12,sale_derecho,1
+seg_001.mp4,1414,motorcycle,4,sin_cruce_detectado,0
+seg_001.mp4,1422,motorcycle,67,sin_cruce_detectado,0
+seg_001.mp4,1468,motorcycle,140,sin_cruce_detectado,0
+seg_001.mp4,1475,motorcycle,107,sale_izquierdo,1
+seg_001.mp4,1483,bicycle,26,sin_cruce_detectado,0
+seg_001.mp4,1533,motorcycle,26,sin_cruce_detectado,0
+seg_001.mp4,1547,car,100,sale_derecho -> sale_izquierdo,2
+seg_001.mp4,1555,car,102,sale_derecho,1
+seg_001.mp4,1603,car,206,sale_derecho -> sale_superior -> entra_superior,3
+seg_001.mp4,1608,car,104,entra_superior -> sale_izquierdo,2
+seg_001.mp4,1619,motorcycle,48,sin_cruce_detectado,0
+seg_001.mp4,1629,car,112,sale_derecho -> sale_izquierdo,2
+seg_001.mp4,1639,motorcycle,73,sale_derecho,1
+seg_001.mp4,1638,car,102,entra_superior -> sale_izquierdo,2
+seg_001.mp4,1644,car,316,entra_superior -> entra_derecho,2
+seg_001.mp4,1665,car,101,sale_derecho,1
+seg_001.mp4,1698,car,120,sale_derecho,1
+seg_001.mp4,1729,motorcycle,267,sin_cruce_detectado,0
+seg_001.mp4,1741,motorcycle,52,sin_cruce_detectado,0
+seg_001.mp4,1783,car,66,sale_derecho,1
+seg_001.mp4,1801,car,51,sale_derecho,1
+seg_001.mp4,1813,motorcycle,31,sin_cruce_detectado,0
+seg_001.mp4,1814,motorcycle,18,sin_cruce_detectado,0
+seg_001.mp4,1909,car,81,sale_derecho,1
+seg_001.mp4,1918,motorcycle,57,sale_derecho,1
+seg_001.mp4,1927,motorcycle,1,sin_cruce_detectado,0
+seg_001.mp4,1944,motorcycle,7,sin_cruce_detectado,0
+seg_001.mp4,1959,motorcycle,13,sin_cruce_detectado,0
+seg_001.mp4,2022,car,82,sale_derecho,1
+seg_001.mp4,2023,car,74,sale_derecho,1
+seg_001.mp4,2030,truck,9,sin_cruce_detectado,0
+seg_001.mp4,2032,car,88,sale_derecho,1
+seg_001.mp4,2033,car,94,sale_derecho -> sale_izquierdo,2
+seg_001.mp4,2037,motorcycle,71,sin_cruce_detectado,0
+seg_001.mp4,2044,car,72,entra_derecho,1
+seg_001.mp4,2091,car,46,sin_cruce_detectado,0
+seg_002.mp4,2164,car,48,entra_superior -> sale_superior -> entra_superior -> sale_superior,4
+seg_002.mp4,2190,bicycle,12,sale_derecho,1
+seg_002.mp4,2201,motorcycle,1,sin_cruce_detectado,0
+seg_002.mp4,2207,motorcycle,54,sin_cruce_detectado,0
+seg_002.mp4,2305,car,42,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,2338,car,63,sale_derecho,1
+seg_002.mp4,2396,car,45,sale_izquierdo,1
+seg_002.mp4,2427,car,88,sale_derecho,1
+seg_002.mp4,2582,car,147,entra_superior -> entra_derecho,2
+seg_002.mp4,2596,car,276,entra_superior -> entra_derecho -> sale_derecho -> entra_derecho -> sale_derecho -> entra_derecho -> sale_derecho -> entra_derecho,8
+seg_002.mp4,2603,truck,1,sin_cruce_detectado,0
+seg_002.mp4,2615,car,66,sin_cruce_detectado,0
+seg_002.mp4,2620,car,42,entra_superior -> sale_superior,2
+seg_002.mp4,2669,car,32,sin_cruce_detectado,0
+seg_002.mp4,2682,motorcycle,29,sin_cruce_detectado,0
+seg_002.mp4,2756,car,63,sin_cruce_detectado,0
+seg_002.mp4,2796,car,36,sin_cruce_detectado,0
+seg_002.mp4,2804,car,178,entra_superior -> sale_superior,2
+seg_002.mp4,2805,car,100,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,2812,car,78,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,2820,car,86,sale_derecho,1
+seg_002.mp4,2851,car,82,sale_derecho,1
+seg_002.mp4,2888,truck,1,sin_cruce_detectado,0
+seg_002.mp4,2908,truck,1,sin_cruce_detectado,0
+seg_002.mp4,2909,car,847,entra_superior -> sale_izquierdo,2
+seg_002.mp4,2964,car,58,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,2980,car,1,sin_cruce_detectado,0
+seg_002.mp4,3144,car,70,sale_derecho,1
+seg_002.mp4,3225,motorcycle,1,sin_cruce_detectado,0
+seg_002.mp4,3227,motorcycle,9,sin_cruce_detectado,0
+seg_002.mp4,2972,car,168,entra_superior,1
+seg_002.mp4,3236,car,69,sale_derecho,1
+seg_002.mp4,3253,car,53,sale_derecho,1
+seg_002.mp4,3297,car,73,sale_derecho,1
+seg_002.mp4,3308,motorcycle,60,sin_cruce_detectado,0
+seg_002.mp4,3326,car,129,sale_derecho -> sale_superior,2
+seg_002.mp4,3335,motorcycle,3,sin_cruce_detectado,0
+seg_002.mp4,3361,car,88,sale_derecho,1
+seg_002.mp4,3402,motorcycle,22,sin_cruce_detectado,0
+seg_002.mp4,3507,car,64,sale_derecho,1
+seg_002.mp4,3526,motorcycle,33,sin_cruce_detectado,0
+seg_002.mp4,3567,car,80,sale_derecho,1
+seg_002.mp4,3575,motorcycle,16,sin_cruce_detectado,0
+seg_002.mp4,3607,car,89,sale_derecho,1
+seg_002.mp4,3669,motorcycle,1,sin_cruce_detectado,0
+seg_002.mp4,3686,motorcycle,9,sin_cruce_detectado,0
+seg_002.mp4,3707,car,70,sale_derecho,1
+seg_002.mp4,3717,bicycle,44,sin_cruce_detectado,0
+seg_002.mp4,3863,car,69,sale_derecho,1
+seg_002.mp4,3956,car,165,entra_superior -> sale_izquierdo,2
+seg_002.mp4,4033,motorcycle,33,sin_cruce_detectado,0
+seg_002.mp4,4090,car,62,sale_derecho,1
+seg_002.mp4,4079,car,93,entra_superior -> sale_superior,2
+seg_002.mp4,4112,car,83,sale_derecho,1
+seg_002.mp4,4118,truck,25,sale_izquierdo,1
+seg_002.mp4,4133,car,85,sale_derecho,1
+seg_002.mp4,4155,car,64,sale_derecho,1
+seg_002.mp4,4158,car,55,sale_derecho,1
+seg_002.mp4,4176,car,113,entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior,6
+seg_002.mp4,4184,car,284,entra_superior -> entra_derecho,2
+seg_002.mp4,4192,car,58,sale_derecho,1
+seg_002.mp4,4199,car,63,sale_derecho,1
+seg_002.mp4,4213,bicycle,36,sin_cruce_detectado,0
+seg_002.mp4,4214,bicycle,1,sin_cruce_detectado,0
+seg_002.mp4,4229,car,40,sale_derecho,1
+seg_002.mp4,4248,car,2,sin_cruce_detectado,0
+seg_002.mp4,4257,truck,11,sin_cruce_detectado,0
+seg_002.mp4,4271,car,2,sin_cruce_detectado,0
+seg_002.mp4,4272,car,5,sale_superior,1
+seg_002.mp4,4351,car,99,sale_derecho,1
+seg_002.mp4,4358,bicycle,1,sale_derecho,1
+seg_002.mp4,4361,bicycle,70,sin_cruce_detectado,0
+seg_002.mp4,4368,motorcycle,59,sin_cruce_detectado,0
+seg_002.mp4,4333,car,610,entra_superior -> sale_izquierdo,2
+seg_002.mp4,4395,motorcycle,2,sin_cruce_detectado,0
+seg_002.mp4,4413,bicycle,7,sale_izquierdo,1
+seg_002.mp4,4423,car,152,sale_derecho -> sale_superior,2
+seg_002.mp4,4436,car,9,sale_derecho,1
+seg_002.mp4,4452,car,23,sin_cruce_detectado,0
+seg_002.mp4,4454,car,66,sale_derecho,1
+seg_002.mp4,4469,car,78,sale_derecho,1
+seg_002.mp4,4475,car,78,sale_derecho,1
+seg_002.mp4,4479,car,5,sin_cruce_detectado,0
+seg_002.mp4,4478,car,118,entra_superior -> sale_superior,2
+seg_002.mp4,4496,car,68,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,4536,car,535,entra_superior,1
+seg_002.mp4,4641,car,72,sale_derecho,1
+seg_002.mp4,4636,car,34,entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior,12
+seg_002.mp4,4666,car,73,sale_derecho,1
+seg_002.mp4,4734,car,81,sale_derecho,1
+seg_002.mp4,4756,car,3,entra_superior,1
+seg_002.mp4,4765,car,60,sale_derecho,1
+seg_002.mp4,4764,car,332,entra_superior -> sale_superior,2
+seg_002.mp4,4915,car,2,sin_cruce_detectado,0
+seg_002.mp4,4941,car,71,sale_derecho,1
+seg_002.mp4,4960,car,4,sin_cruce_detectado,0
+seg_002.mp4,4833,car,8,entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior,10
+seg_002.mp4,5005,car,37,sin_cruce_detectado,0
+seg_002.mp4,5009,car,79,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,5026,car,4,sale_superior,1
+seg_002.mp4,5029,car,85,sale_derecho -> sale_izquierdo,2
+seg_002.mp4,5031,car,153,entra_superior -> sale_izquierdo,2
+seg_002.mp4,5035,car,72,sale_derecho,1
+seg_003.mp4,4833,car,4,entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior,7
+seg_003.mp4,5098,car,104,sale_derecho -> sale_izquierdo,2
+seg_003.mp4,5175,motorcycle,72,sin_cruce_detectado,0
+seg_003.mp4,5187,car,1301,entra_superior -> sale_izquierdo,2
+seg_003.mp4,5195,motorcycle,8,entra_superior,1
+seg_003.mp4,5207,car,66,sale_derecho,1
+seg_003.mp4,5233,car,89,sale_derecho,1
+seg_003.mp4,5242,motorcycle,65,sin_cruce_detectado,0
+seg_003.mp4,5282,car,61,sale_derecho,1
+seg_003.mp4,5317,motorcycle,37,sin_cruce_detectado,0
+seg_003.mp4,5433,motorcycle,5,sin_cruce_detectado,0
+seg_003.mp4,5451,car,75,sale_derecho,1
+seg_003.mp4,5485,motorcycle,61,sin_cruce_detectado,0
+seg_003.mp4,5494,bicycle,2,sin_cruce_detectado,0
+seg_003.mp4,5503,car,70,sale_derecho,1
+seg_003.mp4,5578,car,67,sale_derecho,1
+seg_003.mp4,5604,car,84,sale_derecho,1
+seg_003.mp4,5660,car,64,sale_derecho -> sale_izquierdo,2
+seg_003.mp4,5676,truck,11,sin_cruce_detectado,0
+seg_003.mp4,5687,car,1,sin_cruce_detectado,0
+seg_003.mp4,5725,car,141,sale_derecho,1
+seg_003.mp4,5720,car,91,entra_superior -> sale_izquierdo,2
+seg_003.mp4,5732,car,3099,entra_superior -> sale_izquierdo,2
+seg_003.mp4,5737,car,131,sale_derecho,1
+seg_003.mp4,5744,car,364,entra_superior -> entra_derecho,2
+seg_003.mp4,5755,car,89,sale_derecho,1
+seg_003.mp4,5762,car,101,sale_derecho,1
+seg_003.mp4,5764,car,115,sale_derecho,1
+seg_003.mp4,5768,motorcycle,23,sale_derecho,1
+seg_003.mp4,5771,motorcycle,15,sin_cruce_detectado,0
+seg_003.mp4,5780,motorcycle,9,sin_cruce_detectado,0
+seg_003.mp4,5785,car,6,sale_derecho,1
+seg_003.mp4,5789,car,47,sin_cruce_detectado,0
+seg_003.mp4,5797,car,131,entra_superior -> sale_izquierdo,2
+seg_003.mp4,5803,car,120,sale_derecho,1
+seg_003.mp4,5808,car,99,sale_derecho,1
+seg_003.mp4,5816,car,103,sale_derecho,1
+seg_003.mp4,5852,car,52,sale_derecho,1
+seg_003.mp4,5861,truck,70,sale_derecho,1
+seg_003.mp4,5877,car,223,entra_superior -> sale_superior,2
+seg_003.mp4,5912,car,358,sale_derecho -> sale_superior,2
+seg_003.mp4,5925,car,66,sin_cruce_detectado,0
+seg_003.mp4,5937,car,70,sale_derecho,1
+seg_003.mp4,5997,car,125,entra_superior -> sale_izquierdo,2
+seg_003.mp4,6011,car,147,entra_superior -> entra_derecho,2
+seg_003.mp4,6035,car,108,sale_derecho,1
+seg_003.mp4,6070,car,79,sale_derecho,1
+seg_003.mp4,6110,car,67,sale_derecho,1
+seg_003.mp4,6147,car,62,sale_derecho,1
+seg_003.mp4,6170,car,56,sale_derecho,1
+seg_003.mp4,6181,car,68,sale_derecho,1
+seg_003.mp4,6188,car,78,sale_derecho,1
+seg_003.mp4,6262,motorcycle,4,sin_cruce_detectado,0
+seg_003.mp4,6295,car,91,sale_derecho,1
+seg_003.mp4,6320,car,316,sale_derecho -> sale_superior -> entra_superior,3
+seg_003.mp4,6299,car,183,entra_superior -> sale_superior -> entra_superior -> entra_derecho,4
+seg_003.mp4,6347,car,57,sale_derecho,1
+seg_003.mp4,6362,car,88,entra_superior -> sale_izquierdo,2
+seg_003.mp4,6400,car,608,entra_superior -> sale_izquierdo,2
+seg_003.mp4,6412,car,116,entra_superior -> entra_derecho,2
+seg_003.mp4,6431,car,111,entra_superior -> entra_derecho,2
+seg_003.mp4,6424,car,463,entra_superior -> sale_izquierdo,2
+seg_003.mp4,6483,car,187,entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior -> entra_superior -> sale_superior,10
+seg_003.mp4,6537,car,75,sale_derecho,1
+seg_003.mp4,6539,car,117,sale_derecho -> sale_superior,2
+seg_003.mp4,6540,car,168,sale_derecho -> sale_superior,2
+seg_003.mp4,6541,car,160,entra_superior,1
+seg_003.mp4,6550,bicycle,82,sin_cruce_detectado,0
+seg_003.mp4,6597,car,64,sale_derecho -> sale_izquierdo,2
+seg_003.mp4,6620,car,1,sin_cruce_detectado,0
+seg_003.mp4,6631,motorcycle,63,sale_derecho,1
+seg_003.mp4,6712,car,199,entra_superior,1
+seg_003.mp4,6725,car,70,sale_derecho,1
+seg_003.mp4,6733,bicycle,174,sin_cruce_detectado,0
+seg_003.mp4,6751,truck,4,sin_cruce_detectado,0
+seg_003.mp4,6759,car,8,sin_cruce_detectado,0
+seg_003.mp4,6747,car,105,entra_superior -> sale_izquierdo,2
+seg_003.mp4,6772,car,2,entra_derecho,1
+seg_003.mp4,6773,car,342,entra_superior -> sale_izquierdo,2
+seg_003.mp4,6787,car,294,entra_superior -> entra_derecho,2
+seg_003.mp4,6821,car,118,sale_derecho -> sale_izquierdo,2
+seg_003.mp4,6942,car,307,entra_izquierdo -> entra_derecho -> sale_derecho -> entra_derecho -> entra_derecho -> entra_derecho,6
+seg_003.mp4,7023,car,64,sale_derecho,1
+seg_003.mp4,5887,car,136,entra_superior -> sale_izquierdo,2
+seg_003.mp4,7034,car,190,sale_derecho -> sale_superior,2
+seg_003.mp4,7115,car,78,sale_derecho,1
+seg_003.mp4,7059,car,156,entra_superior,1
+seg_003.mp4,7160,car,121,entra_superior,1
+seg_004.mp4,7160,car,58,entra_derecho,1
+seg_004.mp4,7273,car,347,sale_derecho -> sale_superior,2
+seg_004.mp4,7330,car,101,entra_superior -> sale_izquierdo,2
+seg_004.mp4,7386,car,117,entra_superior,1
+seg_004.mp4,7432,car,119,sale_derecho,1
+seg_004.mp4,7504,car,100,entra_superior -> sale_izquierdo,2
+seg_004.mp4,7553,car,76,sale_derecho,1
+seg_004.mp4,7578,car,4,sin_cruce_detectado,0
+seg_004.mp4,7781,car,12,sin_cruce_detectado,0
+seg_004.mp4,7801,motorcycle,170,sin_cruce_detectado,0
+seg_004.mp4,7812,car,294,entra_superior -> entra_derecho,2
+seg_004.mp4,7825,car,114,sale_derecho -> sale_superior,2
+seg_004.mp4,7846,truck,5,sin_cruce_detectado,0
+seg_004.mp4,7847,car,106,sale_derecho -> sale_superior,2
+seg_004.mp4,7871,car,73,sale_derecho,1
+seg_004.mp4,7873,car,96,entra_superior -> sale_superior,2
+seg_004.mp4,7882,car,379,entra_superior -> sale_izquierdo,2
+seg_004.mp4,7898,car,193,sin_cruce_detectado,0
+seg_004.mp4,7933,truck,1,sin_cruce_detectado,0
+seg_004.mp4,7945,car,68,sale_derecho,1
+seg_004.mp4,7972,car,5,sin_cruce_detectado,0
+seg_004.mp4,7983,bicycle,11,sin_cruce_detectado,0
+seg_004.mp4,7988,car,209,sale_derecho -> sale_superior,2
+seg_004.mp4,8002,bicycle,2,sin_cruce_detectado,0
+seg_004.mp4,7997,car,135,entra_superior,1
+seg_004.mp4,8037,car,98,sale_derecho -> sale_izquierdo,2
+seg_004.mp4,8045,car,179,sale_derecho -> sale_superior,2
+seg_004.mp4,8063,car,368,entra_superior -> sale_izquierdo,2
+seg_004.mp4,8076,car,303,sale_derecho -> sale_superior -> entra_superior -> sale_superior,4
+seg_004.mp4,8087,car,96,sale_derecho,1
+seg_004.mp4,8098,motorcycle,69,sin_cruce_detectado,0
+seg_004.mp4,8107,bicycle,1,sin_cruce_detectado,0
+seg_004.mp4,8134,car,89,entra_superior -> sale_izquierdo,2
+seg_004.mp4,8155,motorcycle,232,sin_cruce_detectado,0
+seg_004.mp4,8173,car,65,sale_derecho,1
+seg_004.mp4,8203,car,83,entra_superior -> sale_superior,2
+seg_004.mp4,8240,truck,45,sale_derecho -> sale_izquierdo,2
+seg_004.mp4,8251,car,3,sin_cruce_detectado,0
+seg_004.mp4,8274,car,71,sale_derecho,1
+seg_004.mp4,8326,car,82,sale_derecho -> sale_superior,2
+seg_004.mp4,8323,car,150,entra_superior -> entra_derecho,2
+seg_004.mp4,8371,car,116,sale_derecho -> sale_izquierdo,2
+seg_004.mp4,8396,car,206,sale_derecho -> sale_superior -> entra_superior,3
+seg_004.mp4,8397,car,26,sin_cruce_detectado,0
+seg_004.mp4,8408,car,144,sale_derecho -> sale_izquierdo,2
+seg_004.mp4,8420,bicycle,11,sin_cruce_detectado,0
+seg_004.mp4,8435,car,178,sale_derecho -> sale_izquierdo,2
+seg_004.mp4,8471,bicycle,37,sin_cruce_detectado,0
+seg_004.mp4,8476,car,40,sin_cruce_detectado,0
+seg_004.mp4,8480,car,81,sale_derecho,1
+seg_004.mp4,8481,car,121,entra_superior -> entra_derecho,2
+seg_004.mp4,8487,car,78,sale_derecho,1
+seg_004.mp4,8504,bicycle,8,sin_cruce_detectado,0
+seg_004.mp4,8518,bicycle,28,sin_cruce_detectado,0
+seg_004.mp4,8552,car,75,entra_superior -> sale_izquierdo,2
+seg_004.mp4,8591,car,197,sale_derecho -> sale_superior,2
+seg_004.mp4,8594,car,58,sale_derecho,1
+seg_004.mp4,8603,car,73,sale_derecho,1
+seg_004.mp4,8611,car,1,sin_cruce_detectado,0
+seg_004.mp4,8617,car,6,sin_cruce_detectado,0
+seg_004.mp4,8664,bicycle,2,sin_cruce_detectado,0
+seg_004.mp4,8671,car,2,entra_superior,1
+seg_004.mp4,8699,bicycle,75,sin_cruce_detectado,0
+seg_004.mp4,8757,car,115,sale_derecho,1
+seg_004.mp4,8763,car,93,sale_derecho,1
+seg_004.mp4,8764,car,224,entra_superior,1
+seg_004.mp4,8770,car,85,sale_derecho,1
+seg_004.mp4,8773,car,159,sale_derecho,1
+seg_004.mp4,8785,car,179,entra_superior -> sale_izquierdo,2
+seg_004.mp4,8793,car,99,sale_derecho,1
+seg_004.mp4,8796,car,571,entra_superior -> entra_derecho,2
+seg_004.mp4,8811,car,123,entra_superior -> sale_izquierdo,2
+seg_004.mp4,8851,car,107,sale_derecho,1
+seg_004.mp4,8864,car,112,sale_derecho,1
+seg_004.mp4,8867,truck,1,sin_cruce_detectado,0
+seg_004.mp4,8899,car,59,sale_derecho,1
+seg_004.mp4,9064,car,5,sale_derecho,1
+seg_004.mp4,9076,car,28,sin_cruce_detectado,0
+seg_004.mp4,9102,car,94,sale_derecho,1
+seg_004.mp4,9107,car,154,entra_superior -> sale_superior,2
+seg_004.mp4,9119,car,97,sale_derecho,1
+seg_004.mp4,9125,car,49,entra_superior,1
+seg_005.mp4,9119,car,36,sale_superior,1
+seg_005.mp4,9125,car,64,sale_izquierdo,1
+seg_005.mp4,9128,car,116,entra_derecho,1
+seg_005.mp4,9156,car,98,entra_superior -> sale_izquierdo,2
+seg_005.mp4,9203,car,7,sin_cruce_detectado,0
+seg_005.mp4,9251,car,3,sin_cruce_detectado,0
+seg_005.mp4,9264,car,69,sale_derecho,1
+seg_005.mp4,9271,truck,4,sale_derecho,1
+seg_005.mp4,9273,car,66,sin_cruce_detectado,0
+seg_005.mp4,9282,motorcycle,42,sin_cruce_detectado,0
+seg_005.mp4,9277,car,1,entra_superior -> sale_superior,2
+seg_005.mp4,9289,motorcycle,32,entra_derecho,1
+seg_005.mp4,9322,car,62,sale_derecho -> sale_izquierdo,2
+seg_005.mp4,9325,truck,2,sin_cruce_detectado,0
+seg_005.mp4,9359,car,79,entra_superior,1
+seg_005.mp4,9365,car,15,entra_superior,1
+seg_005.mp4,9389,car,73,sale_derecho,1
+seg_005.mp4,9402,truck,6,sin_cruce_detectado,0
+seg_005.mp4,9566,motorcycle,76,sale_derecho,1
+seg_005.mp4,9608,motorcycle,8,sin_cruce_detectado,0
+seg_005.mp4,9640,car,495,entra_superior,1
+seg_005.mp4,9667,car,6,sale_derecho,1
+seg_005.mp4,9676,car,11,sin_cruce_detectado,0
+seg_005.mp4,9698,car,67,sale_derecho,1
+seg_005.mp4,9746,car,237,entra_izquierdo,1
+seg_005.mp4,9787,car,2,sin_cruce_detectado,0
+seg_005.mp4,9799,car,74,sale_derecho,1
+seg_005.mp4,9821,car,1,sin_cruce_detectado,0
+seg_005.mp4,9845,car,153,entra_superior -> entra_derecho,2
+seg_005.mp4,9889,car,161,entra_superior -> entra_derecho,2
+seg_005.mp4,9893,car,1,entra_superior,1
+seg_005.mp4,9939,car,84,sale_derecho,1
+seg_005.mp4,9957,motorcycle,12,sin_cruce_detectado,0
+seg_005.mp4,9959,motorcycle,1,sin_cruce_detectado,0
+seg_005.mp4,9962,motorcycle,5,sin_cruce_detectado,0
+seg_005.mp4,10046,car,130,entra_superior -> entra_derecho,2
+seg_005.mp4,10152,car,57,entra_derecho,1
+seg_005.mp4,10161,truck,2,sin_cruce_detectado,0
+seg_005.mp4,10201,car,100,sale_derecho -> sale_izquierdo,2
+seg_005.mp4,10215,car,2,sale_superior,1
+seg_005.mp4,10228,car,24,sin_cruce_detectado,0
+seg_005.mp4,10237,car,76,sale_derecho,1
+seg_005.mp4,10271,car,53,sale_derecho,1
+seg_005.mp4,10275,motorcycle,73,sin_cruce_detectado,0
+seg_005.mp4,10276,car,56,sale_derecho,1
+seg_005.mp4,10277,car,1,sin_cruce_detectado,0
+seg_005.mp4,10281,car,48,sale_derecho,1
+seg_005.mp4,10289,motorcycle,2,sin_cruce_detectado,0
+seg_005.mp4,10292,motorcycle,30,sin_cruce_detectado,0
+seg_005.mp4,10305,car,64,sale_derecho,1
+seg_005.mp4,10335,bicycle,31,sin_cruce_detectado,0
+seg_005.mp4,10337,car,47,entra_superior -> sale_superior,2
+seg_005.mp4,10351,car,96,sale_derecho,1
+seg_005.mp4,10365,car,79,sale_derecho,1
+seg_005.mp4,10418,car,73,sale_derecho,1
+seg_005.mp4,10421,car,92,entra_superior,1
+seg_005.mp4,10428,car,2,sin_cruce_detectado,0
+seg_005.mp4,10440,bicycle,43,sin_cruce_detectado,0
+seg_005.mp4,10461,car,64,sale_derecho -> sale_izquierdo,2
+seg_005.mp4,10465,truck,1,sin_cruce_detectado,0
+seg_005.mp4,10478,motorcycle,45,sin_cruce_detectado,0
+seg_005.mp4,10480,motorcycle,41,entra_derecho,1
+seg_006.mp4,10490,car,93,entra_superior -> entra_derecho,2
+seg_006.mp4,10508,car,416,entra_superior -> sale_izquierdo,2
+seg_006.mp4,10528,car,107,sale_derecho -> sale_superior -> entra_superior,3
+seg_006.mp4,10557,car,62,sale_derecho,1
+seg_006.mp4,10594,car,73,sale_derecho,1
+seg_006.mp4,10644,car,8,entra_superior -> sale_superior,2
+seg_006.mp4,10675,motorcycle,54,sin_cruce_detectado,0
+seg_006.mp4,10699,car,6,entra_superior,1
+seg_006.mp4,10777,car,141,entra_superior -> entra_derecho,2
+seg_006.mp4,10825,car,162,entra_superior -> entra_derecho,2
+seg_006.mp4,10834,car,183,entra_superior -> entra_derecho,2
+seg_006.mp4,10844,truck,1,sin_cruce_detectado,0
+seg_006.mp4,10848,truck,1,sin_cruce_detectado,0
+seg_006.mp4,10854,truck,2,sin_cruce_detectado,0
+seg_006.mp4,10857,truck,2,sin_cruce_detectado,0
+seg_006.mp4,10864,truck,2,sin_cruce_detectado,0
+seg_006.mp4,10870,truck,1,sin_cruce_detectado,0
+seg_006.mp4,10872,motorcycle,8,sin_cruce_detectado,0
+seg_006.mp4,10877,motorcycle,7,sin_cruce_detectado,0
+seg_006.mp4,10878,motorcycle,122,entra_derecho,1
+seg_006.mp4,10886,car,3,sin_cruce_detectado,0
+seg_006.mp4,10889,motorcycle,107,sin_cruce_detectado,0
+seg_006.mp4,10900,car,82,entra_superior -> sale_izquierdo,2
+seg_006.mp4,10944,car,65,sale_derecho,1
+seg_006.mp4,10976,car,51,sale_derecho,1
+seg_006.mp4,11037,car,2,sin_cruce_detectado,0
+seg_006.mp4,11048,bicycle,58,sin_cruce_detectado,0
+seg_006.mp4,11049,bicycle,58,sale_derecho,1
+seg_006.mp4,11059,bicycle,1,sin_cruce_detectado,0
+seg_006.mp4,11065,motorcycle,66,entra_derecho,1
+seg_006.mp4,11150,car,2,sin_cruce_detectado,0
+seg_006.mp4,11172,motorcycle,44,sale_derecho,1
+seg_006.mp4,11199,car,120,entra_superior,1
+seg_006.mp4,11390,car,13,entra_superior,1
+seg_006.mp4,11467,car,81,sale_derecho,1
+seg_006.mp4,11539,car,149,sale_derecho -> sale_superior,2
+seg_006.mp4,11546,car,65,sale_derecho,1
+seg_006.mp4,11569,car,115,sale_derecho -> sale_superior,2
+seg_006.mp4,11578,car,19,sale_superior,1
+seg_006.mp4,11607,car,7,sale_superior,1
+seg_006.mp4,11626,car,111,sale_derecho -> sale_superior,2
+seg_006.mp4,11728,car,83,entra_superior -> entra_derecho,2
+seg_006.mp4,11773,motorcycle,1,sin_cruce_detectado,0
+seg_006.mp4,11774,bicycle,36,sin_cruce_detectado,0
+seg_006.mp4,11793,car,7,sin_cruce_detectado,0
+seg_006.mp4,11847,car,123,sale_derecho -> sale_superior -> entra_superior -> sale_superior -> entra_superior,5
+seg_006.mp4,11849,motorcycle,198,sin_cruce_detectado,0
+seg_006.mp4,11890,bicycle,63,sin_cruce_detectado,0
+seg_006.mp4,12066,car,87,entra_superior -> sale_superior,2
+seg_006.mp4,12070,car,107,entra_superior -> entra_derecho,2
+seg_006.mp4,12121,motorcycle,22,sin_cruce_detectado,0
+seg_006.mp4,12141,car,100,entra_derecho,1
+seg_006.mp4,12149,car,107,sale_derecho,1
+seg_006.mp4,12188,car,46,sale_derecho -> sale_izquierdo,2
+seg_007.mp4,12204,car,4,sin_cruce_detectado,0
+seg_007.mp4,12248,motorcycle,68,sale_derecho,1
+seg_007.mp4,12321,car,478,entra_superior -> sale_izquierdo,2
+seg_007.mp4,12325,car,58,sale_derecho,1
+seg_007.mp4,12330,car,110,entra_superior -> sale_izquierdo,2
+seg_007.mp4,12338,car,2,sin_cruce_detectado,0
+seg_007.mp4,12463,car,221,entra_superior,1
+seg_007.mp4,12492,car,57,sale_derecho,1
+seg_007.mp4,12498,truck,1,sin_cruce_detectado,0
+seg_007.mp4,12500,truck,7,sin_cruce_detectado,0
+seg_007.mp4,12501,bicycle,75,sale_derecho,1
+seg_007.mp4,12505,car,8,sin_cruce_detectado,0
+seg_007.mp4,12508,car,5,sin_cruce_detectado,0
+seg_007.mp4,12513,truck,13,sin_cruce_detectado,0
+seg_007.mp4,12509,car,91,entra_superior -> entra_derecho,2
+seg_007.mp4,12514,motorcycle,1,sin_cruce_detectado,0
+seg_007.mp4,12519,bicycle,4,sin_cruce_detectado,0
+seg_007.mp4,12527,car,95,entra_superior -> entra_derecho,2
+seg_007.mp4,12570,car,70,sale_derecho,1
+seg_007.mp4,12574,car,67,sale_derecho,1
+seg_007.mp4,12639,car,112,entra_superior -> sale_izquierdo,2
+seg_007.mp4,12647,car,152,entra_superior -> entra_derecho,2
+seg_007.mp4,12675,car,67,sale_derecho,1
+seg_007.mp4,12684,car,72,sale_derecho,1
+seg_007.mp4,12693,car,313,entra_superior -> sale_izquierdo,2
+seg_007.mp4,12709,car,71,sale_derecho,1
+seg_007.mp4,12714,car,171,entra_superior -> entra_derecho,2
+seg_007.mp4,12736,car,69,sale_derecho,1
+seg_007.mp4,12749,motorcycle,64,sale_derecho,1
+seg_007.mp4,12753,car,67,sale_derecho,1
+seg_007.mp4,12755,car,75,sale_derecho,1
+seg_007.mp4,12781,car,72,sale_derecho -> sale_izquierdo,2
+seg_007.mp4,12812,car,111,sin_cruce_detectado,0
+seg_007.mp4,12850,car,102,entra_superior -> sale_izquierdo,2
+seg_007.mp4,12890,car,117,entra_superior -> sale_superior,2
+seg_007.mp4,12924,car,76,sale_derecho,1
+seg_007.mp4,12971,motorcycle,37,entra_derecho,1
+seg_007.mp4,13024,car,81,sale_derecho,1
+seg_007.mp4,13029,car,66,sale_derecho,1
+seg_007.mp4,13033,truck,1,sin_cruce_detectado,0
+seg_007.mp4,13037,car,17,sin_cruce_detectado,0
+seg_007.mp4,13051,car,121,entra_superior -> sale_izquierdo,2
+seg_007.mp4,13069,car,77,sale_derecho,1
+seg_007.mp4,13087,motorcycle,57,sin_cruce_detectado,0
+seg_007.mp4,13133,motorcycle,1,sin_cruce_detectado,0
+seg_007.mp4,13137,motorcycle,29,sin_cruce_detectado,0
+seg_007.mp4,13150,car,199,entra_superior -> entra_derecho,2
+seg_007.mp4,13156,car,78,sale_derecho,1
+seg_007.mp4,13159,car,99,sin_cruce_detectado,0
+seg_007.mp4,13176,car,79,sale_derecho -> sale_izquierdo,2
+seg_007.mp4,13189,car,115,sale_derecho,1
+seg_007.mp4,13194,car,79,sale_derecho -> sale_izquierdo,2
+seg_007.mp4,13196,car,8,sin_cruce_detectado,0
+seg_007.mp4,13204,car,46,sale_derecho,1
+seg_007.mp4,13209,car,1,sin_cruce_detectado,0
+seg_007.mp4,13277,car,205,entra_superior -> entra_derecho,2
+seg_007.mp4,13331,motorcycle,32,sin_cruce_detectado,0
+seg_007.mp4,13352,motorcycle,1,sin_cruce_detectado,0
+seg_008.mp4,13478,car,73,entra_derecho,1
+seg_008.mp4,13491,car,110,entra_superior -> entra_derecho,2
+seg_008.mp4,13500,car,106,entra_derecho,1
+seg_008.mp4,13506,truck,2,sin_cruce_detectado,0
+seg_008.mp4,13515,car,61,sale_derecho -> sale_izquierdo,2
+seg_008.mp4,13525,car,160,entra_superior -> entra_derecho,2
+seg_008.mp4,13565,motorcycle,42,sin_cruce_detectado,0
+seg_008.mp4,13643,car,44,entra_derecho,1
+seg_008.mp4,13745,car,409,entra_superior,1
+seg_008.mp4,13750,car,68,sale_derecho,1
+seg_008.mp4,13766,truck,1,sin_cruce_detectado,0
+seg_008.mp4,13767,truck,4,sin_cruce_detectado,0
+seg_008.mp4,13770,truck,25,sin_cruce_detectado,0
+seg_008.mp4,13773,motorcycle,5,sin_cruce_detectado,0
+seg_008.mp4,13809,car,65,sale_derecho,1
+seg_008.mp4,13822,car,16,sin_cruce_detectado,0
+seg_008.mp4,13825,car,68,sale_derecho,1
+seg_008.mp4,13832,car,121,entra_superior,1
+seg_008.mp4,13839,car,56,sale_derecho,1
+seg_008.mp4,13910,car,82,sale_derecho,1
+seg_008.mp4,14040,car,134,entra_superior,1
+seg_008.mp4,14080,car,328,sale_derecho -> sale_superior,2
+seg_008.mp4,14123,motorcycle,1,sin_cruce_detectado,0
+seg_008.mp4,14128,motorcycle,27,sin_cruce_detectado,0
+seg_008.mp4,14142,bicycle,3,sin_cruce_detectado,0
+seg_008.mp4,14144,car,63,sale_derecho,1
+seg_008.mp4,14145,car,114,entra_superior -> sale_izquierdo,2
+seg_008.mp4,14150,truck,4,sin_cruce_detectado,0
+seg_008.mp4,14155,truck,7,sin_cruce_detectado,0
+seg_008.mp4,14152,car,328,sale_derecho,1
+seg_008.mp4,14154,car,137,entra_superior,1
+seg_008.mp4,14195,motorcycle,3,sin_cruce_detectado,0
+seg_008.mp4,14214,bicycle,2,sin_cruce_detectado,0
+seg_008.mp4,14222,car,2,sin_cruce_detectado,0
+seg_008.mp4,14256,car,1,sin_cruce_detectado,0
+seg_008.mp4,14283,car,73,sale_derecho,1
+seg_008.mp4,14325,car,66,sale_derecho,1
+seg_008.mp4,14328,truck,2,sin_cruce_detectado,0
+seg_008.mp4,14336,truck,5,sin_cruce_detectado,0
+seg_008.mp4,14364,car,106,sale_derecho -> sale_superior,2
+seg_008.mp4,14365,car,112,sale_derecho -> sale_superior,2
+seg_008.mp4,14384,car,59,sale_derecho,1
+seg_009.mp4,14435,car,56,entra_superior -> sale_superior -> entra_superior -> sale_superior,4
+seg_009.mp4,14451,motorcycle,1,sin_cruce_detectado,0
+seg_009.mp4,14463,car,79,sale_derecho,1
+seg_009.mp4,14499,car,61,sale_derecho,1
+seg_009.mp4,14544,car,80,sale_derecho,1
+seg_009.mp4,14560,car,115,entra_superior -> entra_derecho,2
+seg_009.mp4,14566,car,102,entra_superior -> entra_derecho,2
+seg_009.mp4,14621,car,81,sale_derecho,1
+seg_009.mp4,14623,truck,1,sin_cruce_detectado,0
+seg_009.mp4,14656,car,67,sale_derecho,1
+seg_009.mp4,14693,car,47,entra_superior -> sale_superior,2
+seg_009.mp4,14745,car,132,entra_superior,1
+seg_009.mp4,14788,motorcycle,73,sin_cruce_detectado,0
+seg_009.mp4,14793,motorcycle,46,sin_cruce_detectado,0
+seg_009.mp4,14805,car,377,entra_superior -> sale_izquierdo,2
+seg_009.mp4,14817,car,36,sale_derecho,1
+seg_009.mp4,14834,car,21,sin_cruce_detectado,0
+seg_009.mp4,14886,car,47,sale_derecho,1
+seg_009.mp4,14895,car,69,sale_derecho,1
+seg_009.mp4,14910,car,109,entra_superior -> sale_superior -> entra_superior -> sale_superior,4
+seg_009.mp4,14967,car,241,entra_superior,1
+seg_009.mp4,14996,motorcycle,1,sin_cruce_detectado,0
+seg_009.mp4,15001,motorcycle,25,entra_derecho,1
+seg_009.mp4,15016,car,125,entra_superior,1
+seg_009.mp4,15020,car,38,entra_superior -> sale_superior,2
+seg_009.mp4,15029,car,1,sin_cruce_detectado,0
+seg_009.mp4,15023,car,201,entra_superior -> entra_derecho,2
+seg_009.mp4,15025,car,164,sale_derecho,1
+seg_009.mp4,15034,car,3,sin_cruce_detectado,0
+seg_009.mp4,15031,car,183,entra_superior -> sale_izquierdo,2
+seg_009.mp4,15070,car,55,sale_derecho,1
+seg_009.mp4,15080,car,96,entra_superior -> entra_derecho,2
+seg_009.mp4,15139,motorcycle,5,sin_cruce_detectado,0
+seg_009.mp4,15172,car,266,entra_superior -> sale_superior,2
+seg_009.mp4,15191,motorcycle,43,sin_cruce_detectado,0
+seg_009.mp4,15269,car,74,sale_derecho,1
+seg_009.mp4,15291,car,97,sale_derecho,1
+seg_009.mp4,15308,bicycle,45,sin_cruce_detectado,0
+seg_009.mp4,15436,car,99,sale_derecho -> sale_superior,2
+seg_009.mp4,15439,car,131,entra_superior -> entra_derecho,2
+seg_009.mp4,15443,motorcycle,56,sin_cruce_detectado,0
+seg_009.mp4,15447,bicycle,1,sin_cruce_detectado,0
+seg_009.mp4,15478,car,326,entra_izquierdo -> sale_izquierdo,2
+seg_009.mp4,15561,car,158,entra_superior -> sale_superior -> entra_superior -> sale_superior,4
+seg_009.mp4,15569,motorcycle,27,sin_cruce_detectado,0
+seg_009.mp4,15588,car,5,sin_cruce_detectado,0
+seg_009.mp4,15617,car,36,entra_superior,1
+seg_009.mp4,15620,car,30,sale_derecho,1
+seg_010.mp4,15617,car,43,entra_derecho,1
+seg_010.mp4,15620,car,29,sin_cruce_detectado,0
+seg_010.mp4,15626,car,906,entra_superior -> sale_izquierdo,2
+seg_010.mp4,15677,car,159,entra_superior -> entra_derecho,2
+seg_010.mp4,15689,car,211,entra_superior -> entra_derecho,2
+seg_010.mp4,15696,car,217,entra_superior -> entra_derecho,2
+seg_010.mp4,15728,car,115,sale_derecho,1
+seg_010.mp4,15726,car,51,entra_superior,1
+seg_010.mp4,15766,car,30,sale_superior,1
+seg_010.mp4,15763,car,112,entra_superior -> entra_derecho,2
+seg_010.mp4,15857,car,127,entra_superior,1
+seg_010.mp4,15860,car,257,entra_superior -> entra_derecho,2
+seg_010.mp4,15864,motorcycle,42,sale_derecho,1
+seg_010.mp4,15862,car,76,entra_superior -> sale_izquierdo,2
+seg_010.mp4,15870,bicycle,53,sale_derecho,1
+seg_010.mp4,15874,car,29,entra_derecho,1
+seg_010.mp4,15877,car,65,sale_derecho,1
+seg_010.mp4,15894,car,31,sin_cruce_detectado,0
+seg_010.mp4,15898,truck,3,sin_cruce_detectado,0
+seg_010.mp4,15903,truck,19,entra_derecho,1
+seg_010.mp4,15958,motorcycle,32,sin_cruce_detectado,0
+seg_010.mp4,15978,car,413,entra_superior -> sale_izquierdo,2
+seg_010.mp4,15989,car,136,entra_superior -> entra_derecho,2
+seg_010.mp4,15995,car,3,sin_cruce_detectado,0
+seg_010.mp4,15998,car,4,sin_cruce_detectado,0
+seg_010.mp4,16000,truck,2,sin_cruce_detectado,0
+seg_010.mp4,16002,truck,4,sin_cruce_detectado,0
+seg_010.mp4,16005,car,14,sin_cruce_detectado,0
+seg_010.mp4,16008,car,1,sin_cruce_detectado,0
+seg_010.mp4,16012,car,1,sin_cruce_detectado,0
+seg_010.mp4,16006,car,345,entra_superior -> entra_derecho,2
+seg_010.mp4,16016,truck,2,sin_cruce_detectado,0
+seg_010.mp4,16018,car,2,sin_cruce_detectado,0
+seg_010.mp4,16022,car,16,sin_cruce_detectado,0
+seg_010.mp4,16024,car,1,sin_cruce_detectado,0
+seg_010.mp4,16025,car,2,sin_cruce_detectado,0
+seg_010.mp4,16026,truck,4,sin_cruce_detectado,0
+seg_010.mp4,16027,truck,1,sin_cruce_detectado,0
+seg_010.mp4,16037,car,86,sale_derecho -> sale_superior -> entra_superior -> sale_superior,4
+seg_010.mp4,16044,motorcycle,131,sin_cruce_detectado,0
+seg_010.mp4,16055,car,27,entra_superior,1
+seg_010.mp4,16059,car,67,sale_derecho,1
+seg_010.mp4,16069,car,654,entra_superior,1
+seg_010.mp4,16086,motorcycle,1,sin_cruce_detectado,0
+seg_010.mp4,16095,motorcycle,7,sin_cruce_detectado,0
+seg_010.mp4,16098,motorcycle,3,sin_cruce_detectado,0
+seg_010.mp4,16099,motorcycle,28,entra_derecho,1
+seg_010.mp4,16193,car,82,entra_superior -> sale_superior,2
+seg_010.mp4,16199,car,105,entra_superior -> entra_derecho,2
+seg_010.mp4,16201,car,1,sin_cruce_detectado,0
+seg_010.mp4,16205,car,252,entra_superior -> sale_izquierdo,2
+seg_010.mp4,16234,car,86,sale_derecho,1
+seg_010.mp4,16248,motorcycle,79,sale_derecho,1
+seg_010.mp4,16280,car,68,sale_derecho,1
+seg_010.mp4,16290,motorcycle,51,sin_cruce_detectado,0
+seg_010.mp4,16301,bicycle,20,sin_cruce_detectado,0
+seg_010.mp4,16532,car,62,sale_derecho,1
+seg_010.mp4,16541,car,78,entra_superior -> sale_izquierdo,2
+seg_010.mp4,16548,car,64,sale_derecho,1
+seg_010.mp4,16553,truck,2,sin_cruce_detectado,0
+seg_010.mp4,16558,truck,2,sin_cruce_detectado,0
+seg_010.mp4,16559,truck,2,sin_cruce_detectado,0
+seg_010.mp4,16560,truck,1,sin_cruce_detectado,0
+seg_010.mp4,16563,car,2,sin_cruce_detectado,0
+seg_010.mp4,16567,car,13,sin_cruce_detectado,0
+seg_010.mp4,16562,car,108,entra_superior -> entra_derecho,2
+seg_010.mp4,16586,motorcycle,92,entra_superior,1
+seg_010.mp4,16595,motorcycle,6,sin_cruce_detectado,0
+seg_010.mp4,16596,motorcycle,1,sin_cruce_detectado,0
+seg_010.mp4,16597,motorcycle,39,sin_cruce_detectado,0
+seg_010.mp4,16611,motorcycle,48,sin_cruce_detectado,0
+seg_010.mp4,16620,car,75,sale_derecho,1
+seg_010.mp4,16622,motorcycle,4,sin_cruce_detectado,0
+seg_010.mp4,16626,motorcycle,1,sin_cruce_detectado,0
+seg_010.mp4,16667,bicycle,35,entra_derecho,1
+seg_011.mp4,16718,car,470,sale_derecho -> sale_superior -> entra_superior -> sale_superior,4
+seg_011.mp4,16737,bicycle,14,sin_cruce_detectado,0
+seg_011.mp4,16738,motorcycle,1,sin_cruce_detectado,0
+seg_011.mp4,16739,car,66,sale_derecho,1
+seg_011.mp4,16743,car,5,sin_cruce_detectado,0
+seg_011.mp4,16751,car,139,entra_superior -> entra_derecho,2
+seg_011.mp4,16756,motorcycle,12,sin_cruce_detectado,0
+seg_011.mp4,16754,car,450,entra_superior,1
+seg_011.mp4,16768,car,130,entra_superior -> sale_izquierdo,2
+seg_011.mp4,16781,car,119,entra_superior,1
+seg_011.mp4,16787,car,50,entra_derecho,1
+seg_011.mp4,16792,truck,1,sin_cruce_detectado,0
+seg_011.mp4,16794,truck,10,sin_cruce_detectado,0
+seg_011.mp4,16800,truck,4,sin_cruce_detectado,0
+seg_011.mp4,16814,car,5,sin_cruce_detectado,0
+seg_011.mp4,16855,car,81,sale_derecho,1
+seg_011.mp4,16872,motorcycle,36,sin_cruce_detectado,0
+seg_011.mp4,16881,car,98,sin_cruce_detectado,0
+seg_011.mp4,16944,car,85,sale_derecho,1
+seg_011.mp4,16961,car,1,sin_cruce_detectado,0
+seg_011.mp4,16971,car,1086,entra_superior -> sale_superior,2
+seg_011.mp4,17003,car,111,entra_superior -> sale_superior,2
+seg_011.mp4,17045,car,117,sale_derecho -> sale_superior,2
+seg_011.mp4,17054,car,264,entra_superior -> entra_derecho,2
+seg_011.mp4,17066,car,87,sin_cruce_detectado,0
+seg_011.mp4,17069,car,1,sin_cruce_detectado,0
+seg_011.mp4,17065,car,246,entra_superior -> entra_derecho,2
+seg_011.mp4,17078,car,1,sin_cruce_detectado,0
+seg_011.mp4,17084,car,1,sin_cruce_detectado,0
+seg_011.mp4,17085,car,1,sin_cruce_detectado,0
+seg_011.mp4,17088,car,2,sin_cruce_detectado,0
+seg_011.mp4,17090,car,56,sale_derecho,1
+seg_011.mp4,17094,car,21,sin_cruce_detectado,0
+seg_011.mp4,17097,car,2,sin_cruce_detectado,0
+seg_011.mp4,17099,truck,4,sin_cruce_detectado,0
+seg_011.mp4,17102,truck,6,sin_cruce_detectado,0
+seg_011.mp4,17107,car,2,sin_cruce_detectado,0
+seg_011.mp4,17109,truck,2,sin_cruce_detectado,0
+seg_011.mp4,17110,car,1,sin_cruce_detectado,0
+seg_011.mp4,17112,car,1,sin_cruce_detectado,0
+seg_011.mp4,17113,truck,3,sin_cruce_detectado,0
+seg_011.mp4,17114,car,6,sin_cruce_detectado,0
+seg_011.mp4,17117,truck,6,sin_cruce_detectado,0
+seg_011.mp4,17118,truck,3,sin_cruce_detectado,0
+seg_011.mp4,17121,truck,5,sin_cruce_detectado,0
+seg_011.mp4,17124,truck,5,sin_cruce_detectado,0
+seg_011.mp4,17127,truck,4,sin_cruce_detectado,0
+seg_011.mp4,17132,truck,8,sin_cruce_detectado,0
+seg_011.mp4,17137,truck,12,sin_cruce_detectado,0
+seg_011.mp4,17144,car,6,entra_derecho,1
+seg_011.mp4,17191,truck,1,sin_cruce_detectado,0
+seg_011.mp4,17208,car,25,entra_superior -> sale_superior,2
+seg_011.mp4,17221,car,2,sin_cruce_detectado,0
+seg_011.mp4,17227,car,71,entra_superior,1
+seg_011.mp4,17233,car,244,entra_superior -> sale_izquierdo,2
+seg_011.mp4,17270,bicycle,64,sale_derecho,1
+seg_011.mp4,17278,car,64,sale_derecho,1
+seg_011.mp4,17283,truck,5,sin_cruce_detectado,0
+seg_011.mp4,17284,car,3,sin_cruce_detectado,0
+seg_011.mp4,17349,car,136,entra_superior -> entra_derecho,2
+seg_011.mp4,17361,car,1179,entra_superior -> sale_superior,2
+seg_011.mp4,17372,car,167,sale_derecho -> sale_superior,2
+seg_011.mp4,17381,car,123,entra_superior,1
+seg_011.mp4,17383,car,72,sale_derecho,1
+seg_011.mp4,17405,car,3,sin_cruce_detectado,0
+seg_011.mp4,17408,car,1,sin_cruce_detectado,0
+seg_011.mp4,17424,car,9,sale_izquierdo,1
+seg_011.mp4,17561,car,412,entra_superior -> sale_izquierdo,2
+seg_011.mp4,17612,car,59,sale_derecho,1
+seg_011.mp4,17619,car,60,sale_derecho,1
+seg_011.mp4,17667,car,61,entra_derecho,1
+seg_011.mp4,17701,car,189,entra_superior -> entra_derecho,2
+seg_011.mp4,17726,car,67,entra_superior -> sale_superior,2
+seg_011.mp4,17742,car,71,entra_superior -> sale_superior,2
+seg_011.mp4,17770,car,93,sale_derecho,1
+seg_011.mp4,17777,bicycle,5,sin_cruce_detectado,0
+seg_011.mp4,17787,bicycle,102,entra_derecho,1
+seg_011.mp4,17839,motorcycle,24,entra_derecho,1
+seg_011.mp4,17860,car,86,sale_derecho -> sale_superior,2
+seg_011.mp4,17890,bicycle,6,sin_cruce_detectado,0
+seg_011.mp4,17891,bicycle,69,entra_derecho,1
+seg_011.mp4,17895,bicycle,1,sin_cruce_detectado,0
+seg_011.mp4,17901,motorcycle,29,sin_cruce_detectado,0
+seg_011.mp4,17910,motorcycle,1,sin_cruce_detectado,0
+seg_011.mp4,17918,bicycle,66,sale_derecho,1
+seg_011.mp4,17933,motorcycle,1,sin_cruce_detectado,0
+seg_011.mp4,18037,motorcycle,2,sin_cruce_detectado,0
+seg_011.mp4,18066,motorcycle,3,sin_cruce_detectado,0
+seg_012.mp4,18117,car,87,sale_derecho,1
+seg_012.mp4,18196,car,189,entra_superior -> sale_izquierdo,2
+seg_012.mp4,18254,car,58,entra_derecho,1
+seg_012.mp4,18272,car,95,entra_izquierdo -> entra_derecho,2
