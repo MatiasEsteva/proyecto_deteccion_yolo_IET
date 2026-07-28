@@ -1,3 +1,16 @@
+Este repositorio **no incluye** los siguientes archivos por razones de tamaño:
+
+- `data/raw/` — videos originales y etiquetas exportadas desde CVAT
+- `data/dataset/` — dataset procesado (imágenes extraídas + split train/val/test)
+- `data/videos_completos/` — sesiones completas de producción (3 × ~1 hora)
+- `runs/train/finetune_roi/weights/last.pt` — pesos del último checkpoint
+
+Los únicos pesos incluidos son `runs/train/finetune_roi/weights/best.pt`.
+
+Para reproducir el pipeline completo desde cero es necesario contar con:
+1. Los videos originales y sus exportaciones de CVAT (formato YOLO 1.1)
+2. Ejecutar `prepare_dataset.py` para regenerar el dataset
+3. Ejecutar `finetune.py` para reentrenar (o usar `best.pt` directamente para inferencia)
 # Detección de Vehículos y Peatones 
 
 ## Estructura de carpetas
